@@ -32,4 +32,4 @@ The file holds 18,457 sets. The dashboard uses the 4,385 that have a price, piec
 
 ## Tools
 
-Power BI, Power Query, DAX, data modeling
+Power BI, Power Query, DAX
