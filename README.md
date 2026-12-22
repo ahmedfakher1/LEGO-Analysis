@@ -1,41 +1,35 @@
-# Lego Analysis Dashboard
+# LEGO Sets Analysis Dashboard
 
-## overview
+A Power BI report on 4,385 LEGO sets by theme, price, age and release year, with an explorer page for single sets.
 
-an interactive lego data analysis dashboard built with power bi to explore lego sets, themes, age ranges, prices, pieces, and yearly set production.
+![Overview](Dashboard2.jpg)
+![Set explorer](Dashboard1.png)
 
-## key metrics
+## Key figures
 
-- total sets: 4,385
-- average pieces: 411
-- average price: $45
+| Metric | Value |
+| --- | --- |
+| Sets analyzed | 4,385 |
+| Average pieces | 411 |
+| Average price | $45 |
+| Licensed sets | 1,288 |
 
-## dashboard features
+## What the data says
 
-- lego sets exploration table
-- theme group filter
-- theme filter
-- age range filter
-- price range filter
-- total sets by theme
-- total sets by age range
-- price by age range
-- set count by theme group
-- number of sets by year
-- selected set details
+* **Sets for the youngest cost the most per piece:** about 27 cents for ages 1 to 4, against 8 cents for adult sets.
+* **Licensed sets are 73% ahead** of the next theme group (1,288 against 743).
+* **76% of sets start at ages 5 to 9.** They average $34 each, against $197 for adult sets.
+* **City is the largest theme** with 445 sets, ahead of Star Wars (388), Duplo (313) and Friends (296).
 
-## highlighted analysis
+## Reading the charts correctly
 
-- city is the largest displayed theme with 445 sets.
-- star wars follows with 388 sets.
-- the 5 to 9 age range represents the largest share of sets at 76.12%.
-- the 5 to 9 age range also has the highest total price at approximately $114k.
-- the dashboard shows the growth in the number of lego sets across different years.
-- the razor crest is highlighted as a selected set with a price of $600, 6,187 pieces, and an age range of 20+ years.
+The file holds 18,457 sets. The dashboard uses the 4,385 that have a price, piece count, age and image. Older sets are often missing a price, so the jump after 2008 in the yearly chart is about missing data. In the full file, releases grew steadily from 384 in 2000 to 967 in 2022.
 
-## tools
+## Files
 
-- power bi
-- data visualization
-- interactive filtering
-- dashboard design
+* `lego analysis.pbix`: the Power BI report
+* `dataset.csv`: the set catalog
+
+## Tools
+
+Power BI, Power Query, DAX, data modeling
